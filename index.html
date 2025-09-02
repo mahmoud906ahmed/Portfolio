@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Poppins Font path -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Itim Font path-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Itim&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Kalam Font path -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- AOS PATH -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <!-- Bootstrsp path -->
+    <link rel="stylesheet" href="CSS/bootstrap.min.css" />
+    <!-- Font Awesome path -->
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <!-- CSS general path -->
+    <link rel="stylesheet" href="CSS/general.css" />
+    <!-- CSS main path -->
+    <link rel="stylesheet" href="CSS/main.css" />
+    <!-- CSS media path -->
+    <link rel="stylesheet" href="CSS/media.css" />
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="script.js">
+    <!-- CSS icon path -->
+    <link rel="icon" href="img/IMG-20230129-WA0009.jp" />
+    <title>Mahmoud Ahmed - FrontEnd Develober</title>
+  </head>
+
+  <body class="position-relative" id="over-event">
+    <!-- START OF REGION LODING PAGE -->
+    <div class="loading animate-div d-none">
+      <div class="spinner">
+        <div class="rect1"></div>
+        <div class="rect2"></div>
+        <div class="rect3"></div>
+        <div class="rect4"></div>
+        <div class="rect5"></div>
+      </div>
+    </div>
+    <!-- END OF REGION LODING PAGE -->
+
+    <!-- START OF REGION SECTION NAV -->
+    <nav
+      class="active rounded-4 position-fixed mt-2 d-flex justify-content-center align-items-center"
+      id="nav-bar"
+    >
+      <ul>
+        <li>
+          <a id="contact-link" href="#contact"
+            ><i class="fa-solid fa-phone fa-2x"></i>
+            <span id="des-tool" class="position-absolute px-2 rounded-2"
+              >Contact Me</span
+            >
+          </a>
+        </li>
+
+        <li>
+          <a id="port-link" href="#portfolio"
+            ><i class="fa-solid fa-envelope fa-2x"></i>
+            <span id="des-tool" class="position-absolute px-2 rounded-2"
+              >My Projects</span></a>
+        </li>
+
+        <li>
+          <a id="about-link" href="#about"
+            ><i class="fa-solid fa-user fa-2x"></i>
+            <span id="des-tool" class="position-absolute px-2 rounded-2"
+              >About Me</span
+            >
+          </a>
+        </li>
+
+        <li>
+          <a id="home-link" href="#home">
+            <i class="fa-solid fa-house-chimney fa-2x"></i>
+            <span id="des-tool" class="position-absolute px-2 rounded-2"
+              >Home</span
+            >
+          </a>
+        </li>
+      </ul>
+
+      <button class="btn" id="nav-btns">
+        <i id="close" class="fa-solid fa-xmark me-3 fa-2x"></i>
+        <i id="open" class="fa-solid fa-bars fa-2x d-none"></i>
+      </button>
+    </nav>
+    <!-- END OF REGION SECTION NAV -->
+
+    <!-- START OF REGION SECTION HEADER -->
+    <header class="home pt-5 mb-5 position-relative" id="home">
+      <!-- <div id="particles-js" class="position-fixed top-0 end-0 bottom-0">
+        <canvas
+          class="particles-js-canvas-el"
+          width="318"
+          height="645"
+          style="width: 100%; height: 100%"
+        ></canvas>
+      </div> -->
+      <div class="styleBg"></div>
+
+      <div class="container py-5">
+        <div class="row align-items-center justify-content-center">
+          <div class="col-lg-7">
+            <div
+              class="home-info me-5 overflow-x-hidden pb-3"
+              data-aos="fade-right"
+              data-aos-duration="2500"
+            >
+              <h2>H<span>i</span>, There</h2>
+              <h1>I'm <span id="auto-play"></span></h1>
+              <p>
+                I'm a web develober & front-end developer focused on crafting
+                clean & user friendly expriences, I'm passionate about building
+                excellent software that improves the lives of those around me.
+              </p>
+              <div class="cv-btn">
+                <!--CV-->
+                <!--<a href="#" download class="btn my-3 px-4">Download Cv</!--<a>-->
+              </div>
+
+              <div class="social-links mt-2">
+                <!-- https://www.linkedin.com/in/mahmoud-ahmed-677768351/ -->
+                <a href="https://www.linkedin.com/in/mahmoud-ahmed-677768351/>" class="btn" target="_blank">
+                  <i class="fa-brands fa-2x fa-linkedin"></i>
+                </a>
+                <!-- https://github.com/mahmoud906ahmed -->
+                <a href="https://github.com/mahmoud906ahmed"
+                 class="btn" target="_blank">
+                  <i class="fa-brands fa-2x fa-github-square"></i>
+                </a>
+
+                <a
+                  href="https://www.facebook.com/mahmoud.al.malabi"
+                  class="btn"
+                  target="_blank"
+                  ><i class="fa-brands fa-2x fa-facebook"></i
+                ></a>
+
+                <a
+                 href="mailto:mahmoudabomalab2006@gmail.com"
+                class="btn"
+                 target="_blank"
+                >
+                 <i class="fa-solid fa-2x fa-envelope-open"></i>
+                </a>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="home-img" data-aos-duration="3000" data-aos="fade-left">
+              <img
+                src="images/Mahmoud Ahmed.jpg"
+                alt="home image"
+                class="rounded-4 w-100 ms-4"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- END OF REGION SECTION HEADER -->
+
+      <!-- START OF REGION SWITCHER COLOR -->
+      <aside id="side-bar" class="d-flex align-items-sm-start position-fixed">
+        <div class="setting">
+          <i class="fa-solid fa-gear fa-spin fa-2x" role="button"></i>
+        </div>
+        <div id="side-contents">
+          <div
+            class="side-content p-2 d-flex flex-column align-items-center gap-2"
+          >
+            <h3 class="px-2 pb-1 fs-4 border-bottom">Style switcher</h3>
+            <div class="box-color">
+              <span class="item-color rounded-circle" role="button"></span>
+              <span class="item-color rounded-circle" role="button"></span>
+              <span class="item-color rounded-circle" role="button"></span>
+              <span class="item-color rounded-circle" role="button"></span>
+            </div>
+
+            <div class="box-color">
+              <span class="item-color rounded-circle" role="button"></span>
+              <span class="item-color rounded-circle" role="button"></span>
+              <span class="item-color rounded-circle" role="button"></span>
+              <span class="item-color rounded-circle" role="button"></span>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <!-- END OF REGION SWITCHER COLOR -->
+
+      <!-- START OF REGION SWITCHER MOOD -->
+      <div
+        class="mode-command position-fixed d-flex justify-content-center align-items-center z-3"
+      >
+        <div>
+          <i id="light" class="fa-regular fa-sun fa-2x" role="button"></i>
+          <i id="dark" class="fa-solid fa-moon fa-2x d-none" role="button"></i>
+        </div>
+      </div>
+      <!-- END OF REGION SWITCHER MOOD -->
+
+      <!-- START OF REGION AROW DOWN -->
+      <a
+        href="#about"
+        class="go-down position-absolute translate-middle rounded-4"
+      >
+        <i class="fa-solid fa-angles-down fa-3x"></i>
+        <!--      data-aos="fade-down"
+        data-aos-duration="3000" -->
+      </a>
+      <!-- END OF REGION AROW DOWN -->
+
+      <!-- START OF REGION UPAROW -->
+      <a
+        href="#home"
+        class="go-up z-3 translate-middle position-fixed rounded-circle"
+        ><i class="fa-sharp fa-solid fa-arrow-up fa-2x"></i
+      ></a>
+      <!-- END OF REGION UPAROW -->
+    </header>
+    <!-- END OF REGION SECTION HEADER -->
+
+    <!-- START OF REGION SECTION ABOUT -->
+    <section class="about py-5 overflow-x-hidden" id="about">
+      <div class="main-section-head position-relative text-center pt-5 mt-5">
+        <h2>About <span>Me</span></h2>
+        <h3>About <span>Me </span></h3>
+      </div>
+      <body class="container py-5">
+        <div class="row pt-5">
+          <div class="col-lg-6">
+            <div
+              class="porsonal-info-right"
+              data-aos="fade-up-right"
+              data-aos-duration="1300"
+            >
+              <h3>Personal Information</h3>
+              <div class="list-info d-flex gap-5">
+                <ul class="d-flex flex-column gap-4 p-0">
+                  <li>
+                    <strong>Name:</strong> <br />
+                    <span>Mahmoud Ahmed</span>
+                  </li>
+                  <li>
+                    <strong>Address:</strong> <br />
+                    <span>Ismailia, Egypt</span>
+                  </li>
+                  <li>
+                    <strong>Email:</strong> <br />
+                    <a href="mailto:mahmoudabomalab2006@gmail.com">Mahmoud Ahmed</a>
+                  </li>
+                  <li>
+                    <strong>GitHub:</strong> <br />
+                    <a href="https://github.com/mahmoud906ahmed">mahmoud906ahmed</a>
+                  </li>
+                </ul>
+
+                <ul class="d-flex flex-column gap-4">
+                  <li>
+                    <strong>Age:</strong> <br />
+                    <span>19 years old</span>
+                  </li>
+                  <li>
+                    <strong>Languages:</strong> <br />
+                    <span>Arabic, English</span>
+                  </li>
+                  <li>
+                    <strong>Phone:</strong> <br />
+                    <a href="#">+201022489917</a>
+                  </li>
+                  <li>
+                    <strong>Linkedin:</strong> <br />
+                    <a href="https://github.com/mahmoud906ahmed">Mahmoud Ahmed</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div
+              class="personal-info-left d-flex flex-column gap-4"
+              data-aos="fade-up-left"
+              data-aos-duration="1700"
+            >
+              <div class="div-one border border-2 p-3">
+                <h5 class="fw-bold">5</h5>
+                <span class="fs-4 pt-3">Years of Experience</span>
+              </div>
+
+              <div class="div-two border border-2 p-3">
+                <h5 class="fw-bold">87+</h5>
+                <span class="fs-4 pt-3">Completed projects</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+    <!-- END OF REGION SECTION FOOTER -->
+
+    <div
+      class="overlay position-absolute top-0 start-0 w-100 h-100 d-none"
+    ></div>
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title" data-en="My Projects" data-ar="مشاريعي">My Projects</h2>
+            <div class="projects-container">
+                <div class="project-card" data-aos="fade-up">
+                    <img src="images/depositphotos_158349412-stock-photo-hand-working-cashier-machine.jpg" alt="POS Store Management System" loading="lazy">
+                    <div class="project-overlay">
+                        <h3 data-en="POS Store Management System" data-ar="POS Store Management System">POS Store Management System</h3>
+                        <p data-en="Smart Control of Your Sales - Gain Efficiency, Organize Inventory, Faster Checkouts" data-ar="التحكم الذكي لمبيعاتك – اكسب الكفاءة، نظم المخزون، أسرع عمليات الدفع">Smart Control of Your Sales - Gain Efficiency, Organize Inventory, Faster Checkouts</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                            <span class="project-tag"></span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://mahmoud906ahmed.github.io/POS-Store-Management-System/" target="_blank" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span data-en="Live Demo" data-ar="عرض حي">Live Demo</span>
+                            </a>
+                            <a href="https://github.com/mahmoud906ahmed/POS-Store-Management-System" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                                <span data-en="Source Code" data-ar="الكود المصدري">Source Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="images/free-html5-and-css3-login-forms.jpg" alt="Modern Login Page" loading="lazy">
+                    <div class="project-overlay">
+                        <h3 data-en="Modern Login Page" data-ar="Modern Login Page">Modern Login Page</h3>
+                        <p data-en="A smooth login experience with modern elegance: attractive design, user-friendly simplicity" data-ar="آمنة، أنيقة، وسهلة الاستخدام - طريقة حديثة للوصول إلى عالمك">A smooth login experience with modern elegance: attractive design, user-friendly simplicity</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                            <span class="project-tag"></span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://mahmoud906ahmed.github.io/Modern-Login-Page/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span data-en="Live Demo" data-ar="عرض حي">Live Demo</span>
+                            </a>
+                            <a href="https://github.com/mahmoud906ahmed/Modern-Login-Page" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                                <span data-en="Source Code" data-ar="الكود المصدري">Source Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="images/Travel.png" alt="Egypt Travel" loading="lazy">
+                    <div class="project-overlay">
+                        <h3 data-en="Egypt Tavel" data-ar="Egypt Travel">Egypt Travel</h3>
+                        <p data-en="Discover the Magic of Egypt – History, Adventure, and Unforgettable Journeys" data-ar="اكتشف سحر مصر - التاريخ والمغامرة والرحلات التي لا تُنسى">Discover the Magic of Egypt – History, Adventure, and Unforgettable Journeys</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                            <span class="project-tag"></span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://mahmoud906ahmed.github.io/Egypt-Travel/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span data-en="Live Demo" data-ar="عرض حي">Live Demo</span>
+                            </a>
+                            <a href="https://github.com/mahmoud906ahmed/Egypt-Travel" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                                <span data-en="Source Code" data-ar="الكود المصدري">Source Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+                    <img src="images/Cafe.jpg" alt="Delicious Cafe" loading="lazy">
+                    <div class="project-overlay">
+                        <h3 data-en="Delicious Cafe" data-ar="Delicious Cafe">Delicious Cafe</h3>
+                        <p data-en="Fresh Brews, Warm Atmosphere – Bringing the Café Experience Online" data-ar="مشروبات طازجة، أجواء دافئة - نُقدّم تجربة المقهى على الإنترنت">Fresh Brews, Warm Atmosphere – Bringing the Café Experience Online</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                            <span class="project-tag"></span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://mahmoud906ahmed.github.io/Delicious-Cafe-Website/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span data-en="Live Demo" data-ar="عرض حي">Live Demo</span>
+                            </a>
+                            <a href="https://github.com/mahmoud906ahmed/Delicious-Cafe-Website" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                                <span data-en="Source Code" data-ar="الكود المصدري">Source Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+                    <img src="images/Yummy.png" alt="Yummy" loading="lazy">
+                    <div class="project-overlay">
+                        <h3 data-en="Yummy" data-ar="Yummy">Yummy</h3>
+                        <p data-en="Taste Meets Design – A Delicious Experience for Food Lovers" data-ar="الذوق يلتقي بالتصميم - تجربة لذيذة لعشاق الطعام">Taste Meets Design – A Delicious Experience for Food Lovers</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                            <span class="project-tag"></span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://mahmoud906ahmed.github.io/Yummy/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span data-en="Live Demo" data-ar="عرض حي">Live Demo</span>
+                            </a>
+                            <a href="https://github.com/mahmoud906ahmed/Yummy" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                                <span data-en="Source Code" data-ar="الكود المصدري">Source Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="500">
+                    <img src="images/Screenshot 2025-09-02 222501.png" alt="Login Page" loading="lazy">
+                    <div class="project-overlay">
+                        <h3 data-en="Login Page" data-ar="Login Page">Login Page</h3>
+                        <p data-en="Secure, Modern, and Effortless — Your Gateway to Seamless Access" data-ar="آمنة، حديثة، وسهلة الاستخدام - بوابتك إلى الوصول السلس">Secure, Modern, and Effortless — Your Gateway to Seamless Access</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                            <span class="project-tag"></span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://mahmoud906ahmed.github.io/Login-Page/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span data-en="Live Demo" data-ar="عرض حي">Live Demo</span>
+                            </a>
+                            <a href="https://github.com/mahmoud906ahmed/Login-Page" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                                <span data-en="Source Code" data-ar="الكود المصدري">Source Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title" data-en="My Skills" data-ar="مهاراتي">My Skills</h2>
+            <div class="skills-container">
+                <div class="skill-item" data-aos="fade-up">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fab fa-html5" style="color: #E34F26;"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>HTML5/CSS3</h3>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar" style="width: 100%"></div>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fab fa-js" style="color: #F7DF1E;"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>JavaScript/TypeScript</h3>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar" style="width: 100%"></div>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fab fa-react" style="color: #61DAFB;"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>React/React Native</h3>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar" style="width: 100%"></div>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                        </div>
+                    </div>
+                  </div>
+
+                <div class="skill-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fab fa-node-js" style="color: #339933;"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Node.js/Express</h3>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar" style="width: 100%"></div>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!--<div class="skill-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fab fa-python" style="color: #3776AB;"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Python/Django</h3>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar" style="width: 100%"></div>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                        </div>
+                    </div>
+                </!--<div>
+
+                <div class="skill-item" data-aos="fade-up" data-aos-delay="500">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fas fa-database" style="color: #47A248;"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>MongoDB/PostgreSQL</h3>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar" style="width: 100%"></div>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-item" data-aos="fade-up" data-aos-delay="600">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fab fa-docker" style="color: #2496ED;"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Docker/Kubernetes</h3>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar" style="width: 100%"></div>
+                                <span class="skill-percentage">70%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-item" data-aos="fade-up" data-aos-delay="700">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fab fa-aws" style="color: #FF9900;"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>AWS/Cloud Services</h3>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar" style="width: 100%"></div>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-item" data-aos="fade-up" data-aos-delay="800">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fab fa-android" style="color: #3DDC84;"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Mobile Development</h3>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar" style="width: 100%"></div>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-item" data-aos="fade-up" data-aos-delay="900">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fas fa-brain" style="color: #FF4B4B;"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>AI/Machine Learning</h3>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar" style="width: 100%"></div>
+                                <span class="skill-percentage">65%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>-->
+    </section>
+    
+    <section id="contact">
+        <h2 class="section-title" data-en="Contact Me" data-ar="تواصل معي">Contact Me</h2>
+        <div class="contact-info">
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <h3 data-en="Email" data-ar="البريد الإلكتروني">Email</h3>
+                <p>mahmoudabomalab2006@gmail.com</p>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <h3 data-en="Phone" data-ar="رقم الهاتف">Phone</h3>
+                <p>+201022489917</p>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3 data-en="Location" data-ar="العنوان">Location</h3>
+                <p data-en="Ismailia" data-ar="الاسماعيليه">Ismailia</p>
+            </div>
+        </div>
+        <form onsubmit="return handleSubmit(event)" class="contact-form">
+            <div class="form-group">
+                <input type="text" data-en-placeholder="Name" data-ar-placeholder="الاسم" placeholder="Name" required>
+                <i class="fas fa-user"></i>
+            </div>
+            <div class="form-group">
+                <input type="email" data-en-placeholder="Email" data-ar-placeholder="البريد الإلكتروني" placeholder="Email" required>
+                <i class="fas fa-envelope"></i>
+            </div>
+            <div class="form-group">
+                <textarea data-en-placeholder="Your Message" data-ar-placeholder="رسالتك" placeholder="Your Message" required></textarea>
+                <i class="fas fa-comment"></i>
+            </div>
+            <button type="submit">
+                <span data-en="Send Message" data-ar="إرسال">Send Message</span>
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </form>
+    </section>
+
+    <!-- jq JS PATH -->
+    <script src="JS/jquery-3.7.1.min.js"></script>
+    <!-- JS Bootstrap path -->
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <!-- AOS PATH -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <!--  -->
+    <script src="JS/particles.js"></script>
+    <!-- Load library from the CDN -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <!-- MAIN JS PATH -->
+    <script src="JS/main.js"></script>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  </body>
+</html>
